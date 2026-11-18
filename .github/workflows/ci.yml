@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install
+        run: uv sync --group dev
+
+      - name: Unit tests
+        run: uv run pytest -q
+
+      - name: Lexical evaluation runs end to end
+        run: uv run aml-eval eval --retriever bm25 --out results/bm25-ci.json
+
+      - name: Golden set integrity
+        run: |
+          uv run python - <<'PY'
+          import json
+          from amlrag.corpus import load_corpus
+          from amlrag.evaluate import load_golden
+
+          docs = {c.doc_id for c in load_corpus()}
+          golden = load_golden()
+          assert len(golden) >= 20, len(golden)
+          missing = [
+              (item["id"], d)
+              for item in golden
+              for d in item["doc_ids"]
+              if d not in docs
+          ]
+          assert not missing, f"golden set references missing docs: {missing}"
+          unanswerable = [i for i in golden if i.get("unanswerable")]
+          assert len(unanswerable) >= 3, "need unanswerable items to measure refusal"
+          print(f"{len(golden)} items, {len(docs)} docs, {len(unanswerable)} unanswerable")
+          PY
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eval-bm25
+          path: results/bm25-ci.json
+          if-no-files-found: error

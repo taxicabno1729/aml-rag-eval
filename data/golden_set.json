@@ -1,0 +1,31 @@
+{
+  "$comment": "Golden set for retrieval evaluation. Every item names the document that answers it; questions are answerable from that document alone. Items tagged unanswerable=true have no supporting document on purpose — they measure whether the system refuses instead of inventing.",
+  "items": [
+    {"id": "Q01", "question": "What are the three stages of money laundering?", "doc_ids": ["money-laundering"]},
+    {"id": "Q02", "question": "What does placement mean in money laundering?", "doc_ids": ["money-laundering"]},
+    {"id": "Q03", "question": "Why do banks apply know your customer checks?", "doc_ids": ["know-your-customer"]},
+    {"id": "Q04", "question": "What is enhanced due diligence used for?", "doc_ids": ["know-your-customer"]},
+    {"id": "Q05", "question": "Who must file a suspicious activity report?", "doc_ids": ["suspicious-activity-report"]},
+    {"id": "Q06", "question": "When must a suspicious activity report be filed?", "doc_ids": ["suspicious-activity-report"]},
+    {"id": "Q07", "question": "What is the role of the Financial Action Task Force?", "doc_ids": ["financial-action-task-force"]},
+    {"id": "Q08", "question": "What are the FATF recommendations about?", "doc_ids": ["financial-action-task-force"]},
+    {"id": "Q09", "question": "What does the Office of Foreign Assets Control administer?", "doc_ids": ["office-of-foreign-assets-control"]},
+    {"id": "Q10", "question": "What is a specially designated national?", "doc_ids": ["office-of-foreign-assets-control"]},
+    {"id": "Q11", "question": "Who counts as a beneficial owner of a company?", "doc_ids": ["beneficial-ownership"]},
+    {"id": "Q12", "question": "What is a shell corporation used for?", "doc_ids": ["shell-corporation"]},
+    {"id": "Q13", "question": "What is structuring of cash deposits?", "doc_ids": ["structuring"]},
+    {"id": "Q14", "question": "Why are politically exposed persons treated as higher risk?", "doc_ids": ["politically-exposed-person"]},
+    {"id": "Q15", "question": "How is cryptocurrency used for money laundering?", "doc_ids": ["cryptocurrency-and-crime"]},
+    {"id": "Q16", "question": "What are mixing services and tumblers?", "doc_ids": ["cryptocurrency-and-crime"]},
+    {"id": "Q17", "question": "What sanctions were applied to Tornado Cash?", "doc_ids": ["tornado-cash"]},
+    {"id": "Q18", "question": "How does a Bitcoin transaction work?", "doc_ids": ["bitcoin"]},
+    {"id": "Q19", "question": "What does Chainalysis do?", "doc_ids": ["chainalysis"]},
+    {"id": "Q20", "question": "What information is needed for a wire transfer?", "doc_ids": ["wire-transfer"]},
+    {"id": "Q21", "question": "What are international sanctions intended to do?", "doc_ids": ["international-sanctions"]},
+    {"id": "Q22", "question": "What is an Ethereum transaction nonce?", "doc_ids": ["ethereum-transactions"]},
+    {"id": "Q23", "question": "What is the difference between an externally owned account and a contract account?", "doc_ids": ["ethereum-accounts"]},
+    {"id": "Q24", "question": "What is the capital of Mongolia?", "doc_ids": [], "unanswerable": true},
+    {"id": "Q25", "question": "How do I bake sourdough bread at home?", "doc_ids": [], "unanswerable": true},
+    {"id": "Q26", "question": "What is the boiling point of mercury?", "doc_ids": [], "unanswerable": true}
+  ]
+}

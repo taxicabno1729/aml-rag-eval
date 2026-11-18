@@ -1,0 +1,621 @@
+{
+  "retriever": "bm25",
+  "k": 10,
+  "index_seconds": 0.01,
+  "n_chunks": 464,
+  "n_docs": 17,
+  "recall": {
+    "1": 0.7826,
+    "3": 0.9565,
+    "5": 1.0,
+    "10": 1.0
+  },
+  "ndcg": {
+    "1": 0.7826,
+    "3": 0.8866,
+    "5": 0.9054,
+    "10": 0.9054
+  },
+  "mrr": 0.8732,
+  "refusal_accuracy": 1.0,
+  "n_answerable": 23,
+  "n_unanswerable": 3,
+  "false_refusals": [
+    "Q19"
+  ],
+  "mean_groundedness": 1.0,
+  "items": [
+    {
+      "item_id": "Q01",
+      "question": "What are the three stages of money laundering?",
+      "gold_doc_ids": [
+        "money-laundering"
+      ],
+      "retrieved_doc_ids": [
+        "money-laundering",
+        "money-laundering",
+        "money-laundering",
+        "money-laundering",
+        "bitcoin",
+        "politically-exposed-person",
+        "politically-exposed-person",
+        "structuring",
+        "beneficial-ownership",
+        "cryptocurrency-and-crime"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "According to the United States Treasury Department: Money laundering is the process of making illegally-gained proceeds (i.e., \"dirty money\") appear legal (i.e., \"clean\"). Typically, it involves three steps: placement, layering, and integration. Then, the money is moved around to create confusion, sometimes by wiring or transferring through numerous accounts."
+    },
+    {
+      "item_id": "Q02",
+      "question": "What does placement mean in money laundering?",
+      "gold_doc_ids": [
+        "money-laundering"
+      ],
+      "retrieved_doc_ids": [
+        "money-laundering",
+        "structuring",
+        "money-laundering",
+        "money-laundering",
+        "money-laundering",
+        "money-laundering",
+        "cryptocurrency-and-crime",
+        "money-laundering",
+        "ethereum-transactions",
+        "suspicious-activity-report"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "Most countries implement some anti-money-laundering measures. In the past, the term \"money laundering\" was applied only to financial transactions related to organized crime. Courts have characterized as money laundering acts of financial crimes committed by private individuals, drug dealers, businesses, corrupt officials, members of criminal organizations such as the Mafia, and even states."
+    },
+    {
+      "item_id": "Q03",
+      "question": "Why do banks apply know your customer checks?",
+      "gold_doc_ids": [
+        "know-your-customer"
+      ],
+      "retrieved_doc_ids": [
+        "know-your-customer",
+        "know-your-customer",
+        "know-your-customer",
+        "know-your-customer",
+        "know-your-customer",
+        "know-your-customer",
+        "beneficial-ownership",
+        "politically-exposed-person",
+        "know-your-customer",
+        "politically-exposed-person"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "The main categories of Know-Your-Customer requirements of CDD, along with the need for additional checks for high risk clients have been set out in the United States in the Financial Industry Regulatory Authority (FINRA) Rule 2090, which states that financial institutions must use reasonable diligence to identify and retain the identity of every customer and every person acting on behalf of those customers. Information deemed necessary for enforcing know your customer requirements include the Customer Identification Program (CIP), Customer Due Diligence (CDD), and Enhanced Due Diligence (EDD). To fulfill the requirements set out by FinCEN in the 2016 CDD Rule, these checks should be supported by an on-going monitoring programme."
+    },
+    {
+      "item_id": "Q04",
+      "question": "What is enhanced due diligence used for?",
+      "gold_doc_ids": [
+        "know-your-customer"
+      ],
+      "retrieved_doc_ids": [
+        "know-your-customer",
+        "politically-exposed-person",
+        "know-your-customer",
+        "know-your-customer",
+        "politically-exposed-person",
+        "know-your-customer",
+        "know-your-customer",
+        "know-your-customer",
+        "politically-exposed-person",
+        "politically-exposed-person"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "It should also terminate existing business relationships when CDD obligations cannot be met. === Enhanced Due Diligence (EDD) === Enhanced Due Diligence is required when initial identity checks have been completed and high-risk factors have been identified for an individual or a business. When these requirements have been met \"enhanced\" or additional due diligence above and beyond CDD is conducted which identifies the following information: Source of wealth and funds check Additional identity research Risk identification and assessment Nature of the client Details of company background and activities Director and shareholder information"
+    },
+    {
+      "item_id": "Q05",
+      "question": "Who must file a suspicious activity report?",
+      "gold_doc_ids": [
+        "suspicious-activity-report"
+      ],
+      "retrieved_doc_ids": [
+        "suspicious-activity-report",
+        "suspicious-activity-report",
+        "suspicious-activity-report",
+        "suspicious-activity-report",
+        "suspicious-activity-report",
+        "suspicious-activity-report",
+        "structuring",
+        "suspicious-activity-report",
+        "politically-exposed-person",
+        "suspicious-activity-report"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "000 (daily aggregate amount), and Report suspicious activity that might signal criminal activity (e.g., money laundering, tax evasion) == Reporters == The report can start with any employee of a financial services institution. The employees are trained to be alert for suspicious activity, such as situations where people are trying to wire money out of the country without identification, or activity by someone with no job who starts depositing large amounts of cash into an account. Employees are trained to ask questions about the transaction and communicate their suspicion up their chain of command where further decisions are made about whether to file a report or not."
+    },
+    {
+      "item_id": "Q06",
+      "question": "When must a suspicious activity report be filed?",
+      "gold_doc_ids": [
+        "suspicious-activity-report"
+      ],
+      "retrieved_doc_ids": [
+        "suspicious-activity-report",
+        "suspicious-activity-report",
+        "suspicious-activity-report",
+        "suspicious-activity-report",
+        "structuring",
+        "suspicious-activity-report",
+        "know-your-customer",
+        "suspicious-activity-report",
+        "politically-exposed-person",
+        "suspicious-activity-report"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "In financial regulation, a suspicious activity report (SAR) or suspicious transaction report (STR) is a report made by a financial institution about suspicious or potentially suspicious activity as required under laws designed to counter money laundering, financing of terrorism and other financial crimes. The criteria for when a report is required vary by country, but in general, a report is made when a financial transaction does not make sense to the financial institution, appears unusual for that particular client, or appears to be hiding or obfuscating a different transaction. The report is filed with that country's financial intelligence unit, which is typically a specialist agency designed to collect and analyse transactions and then report these to relevant law enforcement teams."
+    },
+    {
+      "item_id": "Q07",
+      "question": "What is the role of the Financial Action Task Force?",
+      "gold_doc_ids": [
+        "financial-action-task-force"
+      ],
+      "retrieved_doc_ids": [
+        "beneficial-ownership",
+        "suspicious-activity-report",
+        "financial-action-task-force",
+        "know-your-customer",
+        "beneficial-ownership",
+        "politically-exposed-person",
+        "suspicious-activity-report",
+        "politically-exposed-person",
+        "financial-action-task-force",
+        "money-laundering"
+      ],
+      "rank_of_first_hit": 3,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "ting the development of the standard; however, the standard retains its own independent governance through the working group of international experts. === Financial Action Task Force on Money Laundering === The Financial Action Task Force on Money Laundering (FATF), an independent inter-governmental body that develops and promotes policies to protect the global financial system against money laundering and terrorist financing, was established in 1989, and sets international standards related to beneficial ownership, including the definition of beneficial ownership, which it defines as the natural person(s) who ultimately owns or controls a legal entity and/or the natural person on whose behalf a transaction is being conducted. It also includes those persons who exercise ultimate effective control over a legal person or arrangement."
+    },
+    {
+      "item_id": "Q08",
+      "question": "What are the FATF recommendations about?",
+      "gold_doc_ids": [
+        "financial-action-task-force"
+      ],
+      "retrieved_doc_ids": [
+        "financial-action-task-force",
+        "financial-action-task-force",
+        "financial-action-task-force",
+        "financial-action-task-force",
+        "suspicious-activity-report",
+        "financial-action-task-force",
+        "financial-action-task-force",
+        "financial-action-task-force",
+        "financial-action-task-force",
+        "financial-action-task-force"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "In 2003 the Recommendations, as well as the 9 Special Recommendations were adjusted for the second time. === Compliance mechanism === In February 2004 (Updated as of February 2009) the FATF published a reference document Methodology for Assessing Compliance with the FATF 40 Recommendations and the FATF 9 Special Recommendations. The 2009 Handbook for Countries and Assessors outlines criteria for evaluating whether FATF standards are achieved in participating countries."
+    },
+    {
+      "item_id": "Q09",
+      "question": "What does the Office of Foreign Assets Control administer?",
+      "gold_doc_ids": [
+        "office-of-foreign-assets-control"
+      ],
+      "retrieved_doc_ids": [
+        "office-of-foreign-assets-control",
+        "office-of-foreign-assets-control",
+        "office-of-foreign-assets-control",
+        "office-of-foreign-assets-control",
+        "office-of-foreign-assets-control",
+        "office-of-foreign-assets-control",
+        "tornado-cash",
+        "beneficial-ownership",
+        "wire-transfer",
+        "beneficial-ownership"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "n 1948, OIF activities relating to blocked foreign funds were transferred to the Office of Alien Property, an agency within the Department of Justice. The Division of Foreign Assets Control, OFAC's immediate predecessor, was established in the Office of International Finance by a Treasury Department order in December 1950, following the entry of the People's Republic of China into the Korean War; President Harry S. On October 15, 1962, by a Treasury Department order, the Division of Foreign Assets Control became the Office of Foreign Assets Control."
+    },
+    {
+      "item_id": "Q10",
+      "question": "What is a specially designated national?",
+      "gold_doc_ids": [
+        "office-of-foreign-assets-control"
+      ],
+      "retrieved_doc_ids": [
+        "office-of-foreign-assets-control",
+        "suspicious-activity-report",
+        "politically-exposed-person",
+        "office-of-foreign-assets-control",
+        "suspicious-activity-report",
+        "politically-exposed-person",
+        "beneficial-ownership",
+        "international-sanctions",
+        "structuring",
+        "office-of-foreign-assets-control"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "s a portion of an $8.9 billion penalty imposed in relation to the case as a whole. Appointment as OFAC director is not subject to Senate confirmation. == Specially Designated Nationals == OFAC publishes a list of Specially Designated Nationals (SDNs), which lists people, organizations, and vessels with whom U.S."
+    },
+    {
+      "item_id": "Q11",
+      "question": "Who counts as a beneficial owner of a company?",
+      "gold_doc_ids": [
+        "beneficial-ownership"
+      ],
+      "retrieved_doc_ids": [
+        "beneficial-ownership",
+        "beneficial-ownership",
+        "beneficial-ownership",
+        "beneficial-ownership",
+        "beneficial-ownership",
+        "beneficial-ownership",
+        "beneficial-ownership",
+        "beneficial-ownership",
+        "shell-corporation",
+        "beneficial-ownership"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "individual who benefits from the property. A common example of a beneficial owner is the true owner of funds held by a nominee bank. == Definition == In March 2019, an Inter-American Development Bank (IADB) report defined beneficial owners as \"always natural persons who ultimately own or control a legal entity or arrangement, such as a company, a trust, a foundation, etc.\" According to the United States' Securities Exchange Act, a beneficial owner of a security includes any person who, directly or indirectly, has or shares voting or investment power."
+    },
+    {
+      "item_id": "Q12",
+      "question": "What is a shell corporation used for?",
+      "gold_doc_ids": [
+        "shell-corporation"
+      ],
+      "retrieved_doc_ids": [
+        "shell-corporation",
+        "shell-corporation",
+        "shell-corporation",
+        "shell-corporation",
+        "shell-corporation",
+        "shell-corporation",
+        "money-laundering",
+        "shell-corporation",
+        "shell-corporation",
+        "shell-corporation"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "A shell corporation (also known as a shell company or paper company) is a company or corporation with no significant assets or operations, often formed to obtain financing before beginning business. Shell companies were primarily vehicles for lawfully hiding the identity of their beneficial owners, and this is still their defining feature due to the loopholes in global corporate transparency initiatives. A shell corporation may hold passive investments or be the registered owner of assets, such as intellectual property or ships."
+    },
+    {
+      "item_id": "Q13",
+      "question": "What is structuring of cash deposits?",
+      "gold_doc_ids": [
+        "structuring"
+      ],
+      "retrieved_doc_ids": [
+        "money-laundering",
+        "structuring",
+        "structuring",
+        "tornado-cash",
+        "structuring",
+        "structuring",
+        "know-your-customer",
+        "structuring",
+        "suspicious-activity-report",
+        "structuring"
+      ],
+      "rank_of_first_hit": 2,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "These include \"bank methods, smurfing [also known as structuring], currency exchanges, and double-invoicing\". Structuring: Often known as smurfing, is a method of placement whereby cash is broken into smaller deposits of money, used to defeat suspicion of money laundering and to avoid anti-money laundering reporting requirements. A sub-component of this is to use smaller amounts of cash to purchase bearer instruments, such as money orders, and then ultimately deposit those, again in small amounts."
+    },
+    {
+      "item_id": "Q14",
+      "question": "Why are politically exposed persons treated as higher risk?",
+      "gold_doc_ids": [
+        "politically-exposed-person"
+      ],
+      "retrieved_doc_ids": [
+        "politically-exposed-person",
+        "know-your-customer",
+        "politically-exposed-person",
+        "know-your-customer",
+        "money-laundering",
+        "know-your-customer",
+        "politically-exposed-person",
+        "know-your-customer",
+        "financial-action-task-force",
+        "financial-action-task-force"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "A politically exposed person (PEP) in financial regulation is one who has been entrusted with a prominent public function. A PEP generally presents a higher risk for potential involvement in bribery and corruption by virtue of their position and the influence they may hold. The terms \"politically exposed person\" and senior foreign political figure are often used interchangeably, particularly in international forums."
+    },
+    {
+      "item_id": "Q15",
+      "question": "How is cryptocurrency used for money laundering?",
+      "gold_doc_ids": [
+        "cryptocurrency-and-crime"
+      ],
+      "retrieved_doc_ids": [
+        "cryptocurrency-and-crime",
+        "financial-action-task-force",
+        "cryptocurrency-and-crime",
+        "cryptocurrency-and-crime",
+        "money-laundering",
+        "money-laundering",
+        "cryptocurrency-and-crime",
+        "cryptocurrency-and-crime",
+        "money-laundering",
+        "money-laundering"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "This issue is intensified by the lack of measures against money laundering implemented by centralized cryptocurrency exchanges. A well-known early example of money laundering using cryptocurrencies is Silk Road. Shut down in 2013, with its founder Ross Ulbricht indicted for a money laundering conspiracy among other counts, the website was used for several illicit activities including money laundering solely using bitcoin as a form of payment."
+    },
+    {
+      "item_id": "Q16",
+      "question": "What are mixing services and tumblers?",
+      "gold_doc_ids": [
+        "cryptocurrency-and-crime"
+      ],
+      "retrieved_doc_ids": [
+        "chainalysis",
+        "cryptocurrency-and-crime",
+        "tornado-cash",
+        "international-sanctions",
+        "ethereum-accounts",
+        "shell-corporation",
+        "ethereum-transactions",
+        "know-your-customer",
+        "beneficial-ownership",
+        "money-laundering"
+      ],
+      "rank_of_first_hit": 2,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "ions of dollars from banks and cryptocurrency firms, funding its illegal missile program. $1 million of the stolen funds were recovered in April 2023. In April 2022, Chainalysis came under intense scrutiny during the trial of Roman Sterlingov, who was accused of operating Bitcoin Fog, one of the oldest and most widely used bitcoin mixing services for anonymizing transactions."
+    },
+    {
+      "item_id": "Q17",
+      "question": "What sanctions were applied to Tornado Cash?",
+      "gold_doc_ids": [
+        "tornado-cash"
+      ],
+      "retrieved_doc_ids": [
+        "tornado-cash",
+        "tornado-cash",
+        "international-sanctions",
+        "tornado-cash",
+        "tornado-cash",
+        "tornado-cash",
+        "tornado-cash",
+        "international-sanctions",
+        "international-sanctions",
+        "international-sanctions"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "ce of Foreign Assets Control lacked authority to sanction Tornado Cash software directly, \"as opposed to the rogue persons and entities who abuse it\". On March 21, 2025 the economic sanctions against Tornado Cash have been lifted by the U.S. Department of the Treasury, who \"remain deeply concerned about North Korea's state-sponsored hacking and money laundering campaign,\" and \"will continue to monitor closely any transactions that may benefit malicious cyber actors.\" The prosecution of Tornado Cash founder Roman Storm continues to be ongoing in the Trump Administration with chief legal officer of the crypto firm Variant stating, \"This really is a vestige of the Biden administration's war on crypto,\" and that, \"It's shocking the case is still moving forward.\""
+    },
+    {
+      "item_id": "Q18",
+      "question": "How does a Bitcoin transaction work?",
+      "gold_doc_ids": [
+        "bitcoin"
+      ],
+      "retrieved_doc_ids": [
+        "ethereum-transactions",
+        "bitcoin",
+        "bitcoin",
+        "ethereum-transactions",
+        "bitcoin",
+        "cryptocurrency-and-crime",
+        "bitcoin",
+        "bitcoin",
+        "bitcoin",
+        "ethereum-transactions"
+      ],
+      "rank_of_first_hit": 2,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "much more certain that your transaction was successful and will never be altered. Transactions \u2014 ETH.BUILD A demonstration of how Ethereum transactions work using the ETH.BUILD educational tool. Watch with transcript Typed Transaction Envelope Ethereum originally had one format for transactions."
+    },
+    {
+      "item_id": "Q19",
+      "question": "What does Chainalysis do?",
+      "gold_doc_ids": [
+        "chainalysis"
+      ],
+      "retrieved_doc_ids": [
+        "ethereum-transactions",
+        "structuring",
+        "cryptocurrency-and-crime",
+        "chainalysis",
+        "chainalysis",
+        "chainalysis",
+        "politically-exposed-person",
+        "international-sanctions",
+        "chainalysis",
+        "chainalysis"
+      ],
+      "rank_of_first_hit": 4,
+      "refused": true,
+      "groundedness": null,
+      "answer": "Insufficient evidence in the corpus to answer this. Best candidate matched 0% of the question's terms."
+    },
+    {
+      "item_id": "Q20",
+      "question": "What information is needed for a wire transfer?",
+      "gold_doc_ids": [
+        "wire-transfer"
+      ],
+      "retrieved_doc_ids": [
+        "wire-transfer",
+        "wire-transfer",
+        "wire-transfer",
+        "wire-transfer",
+        "wire-transfer",
+        "wire-transfer",
+        "wire-transfer",
+        "know-your-customer",
+        "wire-transfer",
+        "wire-transfer"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "y banks through which the transfer travels deduct fees from the money being transferred so that the recipient receives less than what the sender sent. For international wire transfers, additional information may be required, such as the recipient\u2019s full name, physical address, bank name and address, bank account number and type, bank routing number, and the bank's SWIFT or IBAN code. == Regulation and price == === In general === Banks may charge fees for wire transfers."
+    },
+    {
+      "item_id": "Q21",
+      "question": "What are international sanctions intended to do?",
+      "gold_doc_ids": [
+        "international-sanctions"
+      ],
+      "retrieved_doc_ids": [
+        "international-sanctions",
+        "international-sanctions",
+        "international-sanctions",
+        "international-sanctions",
+        "international-sanctions",
+        "international-sanctions",
+        "bitcoin",
+        "international-sanctions",
+        "international-sanctions",
+        "international-sanctions"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "ctions do not lead to the diplomatic settlement of a conflict, the use of force can be authorized by the Security Council separately under Article 42. UN sanctions should not be confused with unilateral sanctions that are imposed by individual countries in furtherance of their strategic interests, which is a form of economic warfare. Typically intended as strong economic coercion, measures applied under unilateral sanctions can range between coercive diplomatic efforts, economic warfare, or as preludes to war."
+    },
+    {
+      "item_id": "Q22",
+      "question": "What is an Ethereum transaction nonce?",
+      "gold_doc_ids": [
+        "ethereum-transactions"
+      ],
+      "retrieved_doc_ids": [
+        "ethereum-transactions",
+        "ethereum-accounts",
+        "ethereum-transactions",
+        "ethereum-transactions",
+        "ethereum-accounts",
+        "ethereum-transactions",
+        "ethereum-accounts",
+        "ethereum-transactions",
+        "ethereum-transactions",
+        "ethereum-accounts"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "These fields are RLP-encoded , to look something like this: RLP([nonce, gasPrice, gasLimit, to, value, data, v, r, s]) Ethereum has evolved to support multiple types of transactions to allow for new features such as access lists and EIP-1559 \u00a0 (opens in a new tab) to be implemented without affecting legacy transaction formats. Transactions are interpreted as: TransactionType || TransactionPayload Where the fields are defined as: TransactionType - a number between 0 and 0x7f, for a total of 128 possible transaction types. TransactionPayload - an arbitrary byte array defined by the transaction type."
+    },
+    {
+      "item_id": "Q23",
+      "question": "What is the difference between an externally owned account and a contract account?",
+      "gold_doc_ids": [
+        "ethereum-accounts"
+      ],
+      "retrieved_doc_ids": [
+        "ethereum-accounts",
+        "ethereum-transactions",
+        "ethereum-accounts",
+        "ethereum-accounts",
+        "ethereum-transactions",
+        "ethereum-accounts",
+        "ethereum-accounts",
+        "ethereum-accounts",
+        "ethereum-transactions",
+        "ethereum-transactions"
+      ],
+      "rank_of_first_hit": 1,
+      "refused": false,
+      "groundedness": 1.0,
+      "answer": "Transactions between externally-owned accounts can only be ETH transfers, unless the recipient has delegated to contract code (see codeHash below) Made up of a cryptographic pair of keys: public and private keys that control account activities Contract Creating a contract has a cost because you&#x27;re using network storage Can only send messages in response to receiving a transaction Transactions from an external account to a contract account can trigger code which can execute many different actions, such as transferring tokens or even creating a new contract Contract accounts don&#x27;t have private keys. Instead, they are controlled by the logic of the smart contract code An account examined Ethereum accounts have four fields:"
+    },
+    {
+      "item_id": "Q24",
+      "question": "What is the capital of Mongolia?",
+      "gold_doc_ids": [],
+      "retrieved_doc_ids": [
+        "international-sanctions",
+        "beneficial-ownership",
+        "money-laundering",
+        "structuring",
+        "cryptocurrency-and-crime",
+        "beneficial-ownership",
+        "ethereum-accounts",
+        "ethereum-transactions",
+        "politically-exposed-person",
+        "bitcoin"
+      ],
+      "rank_of_first_hit": null,
+      "refused": true,
+      "groundedness": null,
+      "answer": "Insufficient evidence in the corpus to answer this. Best candidate matched 0% of the question's terms."
+    },
+    {
+      "item_id": "Q25",
+      "question": "How do I bake sourdough bread at home?",
+      "gold_doc_ids": [],
+      "retrieved_doc_ids": [
+        "politically-exposed-person",
+        "ethereum-accounts",
+        "ethereum-transactions",
+        "office-of-foreign-assets-control",
+        "money-laundering",
+        "politically-exposed-person",
+        "ethereum-accounts",
+        "beneficial-ownership",
+        "international-sanctions",
+        "structuring"
+      ],
+      "rank_of_first_hit": null,
+      "refused": true,
+      "groundedness": null,
+      "answer": "Insufficient evidence in the corpus to answer this. Best candidate matched 40% of the question's terms."
+    },
+    {
+      "item_id": "Q26",
+      "question": "What is the boiling point of mercury?",
+      "gold_doc_ids": [],
+      "retrieved_doc_ids": [
+        "money-laundering",
+        "international-sanctions",
+        "beneficial-ownership",
+        "structuring",
+        "beneficial-ownership",
+        "ethereum-accounts",
+        "ethereum-transactions",
+        "politically-exposed-person",
+        "ethereum-transactions",
+        "ethereum-transactions"
+      ],
+      "rank_of_first_hit": null,
+      "refused": true,
+      "groundedness": null,
+      "answer": "Insufficient evidence in the corpus to answer this. Best candidate matched 33% of the question's terms."
+    }
+  ]
+}
